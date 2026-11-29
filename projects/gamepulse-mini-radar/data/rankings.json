@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "state": "ready",
-  "mirroredAt": "2026-11-28T04:45:54.864Z",
-  "sourceUpdatedAt": "2026-11-28T04:45:47.608Z",
-  "displayDate": "2026.11.28",
+  "mirroredAt": "2026-11-29T03:46:42.832Z",
+  "sourceUpdatedAt": "2026-11-29T03:46:35.089Z",
+  "displayDate": "2026.11.29",
   "stale": true,
   "storage": "d1",
   "sourceUrl": "https://gamepulse-mini-radar.polite-chord-7994.chatgpt.site/api/rankings",
@@ -19,14 +19,14 @@
       "id": "popular",
       "label": "应用宝热门榜",
       "status": "fresh",
-      "checkedAt": "2026-11-28T04:45:47.608Z",
+      "checkedAt": "2026-11-29T03:46:35.089Z",
       "message": ""
     },
     {
       "id": "grossing",
       "label": "应用宝畅销榜",
       "status": "fresh",
-      "checkedAt": "2026-11-28T04:45:47.608Z",
+      "checkedAt": "2026-11-29T03:46:35.089Z",
       "message": ""
     },
     {
@@ -45,8 +45,8 @@
         "developer": "开发者信息待来源补充",
         "category": "轻度休闲",
         "subCategory": "休闲闯关",
-        "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验）",
+        "verifiedAt": "2026-07-21T09:52:20.000Z"
       },
       {
         "rank": 2,
@@ -55,7 +55,7 @@
         "category": "轻度休闲",
         "subCategory": "消除",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 3,
@@ -73,7 +73,7 @@
         "category": "棋牌游戏",
         "subCategory": "纸牌",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 5,
@@ -127,7 +127,7 @@
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       }
     ],
     "popular": [
@@ -138,7 +138,7 @@
         "category": "轻度休闲",
         "subCategory": "消除",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 2,
@@ -147,25 +147,25 @@
         "category": "轻度休闲",
         "subCategory": "创新品类",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 3,
-        "title": "砸墙模拟器无限金币",
-        "developer": "开发者信息待来源补充",
-        "category": "轻度休闲",
-        "subCategory": "烧脑",
-        "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
-      },
-      {
-        "rank": 4,
         "title": "腾讯欢乐斗地主",
         "developer": "腾讯",
         "category": "棋牌游戏",
         "subCategory": "纸牌",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
+      },
+      {
+        "rank": 4,
+        "title": "动物搬搬砖",
+        "developer": "开发者信息待来源补充",
+        "category": "小游戏",
+        "subCategory": "玩法待补充",
+        "sourceLabel": "应用宝 · 热门榜",
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 5,
@@ -174,52 +174,52 @@
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 6,
-        "title": "砸墙模拟器小游戏",
-        "developer": "开发者信息待来源补充",
-        "category": "轻度休闲",
-        "subCategory": "创新品类",
-        "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
-      },
-      {
-        "rank": 7,
         "title": "抓大鹅",
         "developer": "厂商信息待公开页确认",
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
+      },
+      {
+        "rank": 7,
+        "title": "甄嬛传：归来",
+        "developer": "开发者信息待来源补充",
+        "category": "小游戏",
+        "subCategory": "玩法待补充",
+        "sourceLabel": "应用宝 · 热门榜 / 应用宝 · 畅销榜",
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 8,
-        "title": "上课偷吃模拟器",
+        "title": "捞火锅啊",
         "developer": "开发者信息待来源补充",
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 9,
-        "title": "上课偷吃作弊模拟器",
+        "title": "不停找找找",
         "developer": "开发者信息待来源补充",
-        "category": "轻度休闲",
-        "subCategory": "消除",
+        "category": "小游戏",
+        "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 10,
-        "title": "向末日开炮",
+        "title": "一箭又一箭",
         "developer": "开发者信息待来源补充",
         "category": "轻度休闲",
-        "subCategory": "经营",
-        "sourceLabel": "应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "subCategory": "烧脑",
+        "sourceLabel": "应用宝 · 热门榜",
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       }
     ],
     "grossing": [
@@ -230,7 +230,7 @@
         "category": "轻度休闲",
         "subCategory": "创新品类",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 2,
@@ -239,25 +239,25 @@
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 3,
-        "title": "我的花园世界",
-        "developer": "开发者信息待来源补充",
-        "category": "轻度休闲",
-        "subCategory": "经营",
-        "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
-      },
-      {
-        "rank": 4,
         "title": "我叫MT：崛起",
         "developer": "开发者信息待来源补充",
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
+      },
+      {
+        "rank": 4,
+        "title": "我的花园世界",
+        "developer": "开发者信息待来源补充",
+        "category": "轻度休闲",
+        "subCategory": "经营",
+        "sourceLabel": "应用宝 · 畅销榜",
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 5,
@@ -266,25 +266,25 @@
         "category": "动作冒险",
         "subCategory": "战术竞技",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 6,
-        "title": "梦幻消除战",
-        "developer": "开发者信息待来源补充",
-        "category": "轻度休闲",
-        "subCategory": "经营",
-        "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
-      },
-      {
-        "rank": 7,
         "title": "浪漫餐厅",
         "developer": "厂商信息待公开页确认",
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
+      },
+      {
+        "rank": 7,
+        "title": "梦幻消除战",
+        "developer": "开发者信息待来源补充",
+        "category": "轻度休闲",
+        "subCategory": "经营",
+        "sourceLabel": "应用宝 · 畅销榜",
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 8,
@@ -293,25 +293,25 @@
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       },
       {
         "rank": 9,
+        "title": "青云诀之伏魔",
+        "developer": "开发者信息待来源补充",
+        "category": "角色扮演",
+        "subCategory": "MMORPG",
+        "sourceLabel": "应用宝 · 畅销榜",
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
+      },
+      {
+        "rank": 10,
         "title": "向往的生活",
         "developer": "开发者信息待来源补充",
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
-      },
-      {
-        "rank": 10,
-        "title": "造化仙府",
-        "developer": "开发者信息待来源补充",
-        "category": "轻度休闲",
-        "subCategory": "经营",
-        "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-11-28T04:45:47.608Z"
+        "verifiedAt": "2026-11-29T03:46:35.089Z"
       }
     ],
     "overseas": [
