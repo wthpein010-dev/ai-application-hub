@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "state": "ready",
-  "mirroredAt": "2026-12-15T16:52:27.590Z",
-  "sourceUpdatedAt": "2026-12-15T16:52:16.417Z",
+  "mirroredAt": "2026-12-16T10:13:45.714Z",
+  "sourceUpdatedAt": "2026-12-16T10:13:35.437Z",
   "displayDate": "2026.12.16",
   "stale": true,
   "storage": "d1",
@@ -19,14 +19,14 @@
       "id": "popular",
       "label": "应用宝热门榜",
       "status": "fresh",
-      "checkedAt": "2026-12-15T16:52:16.417Z",
+      "checkedAt": "2026-12-16T10:13:35.437Z",
       "message": ""
     },
     {
       "id": "grossing",
       "label": "应用宝畅销榜",
       "status": "fresh",
-      "checkedAt": "2026-12-15T16:52:16.417Z",
+      "checkedAt": "2026-12-16T10:13:35.437Z",
       "message": ""
     },
     {
@@ -55,7 +55,7 @@
         "category": "轻度休闲",
         "subCategory": "消除",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 3,
@@ -73,7 +73,7 @@
         "category": "棋牌游戏",
         "subCategory": "纸牌",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 5,
@@ -127,7 +127,7 @@
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       }
     ],
     "popular": [
@@ -138,7 +138,7 @@
         "category": "轻度休闲",
         "subCategory": "消除",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 2,
@@ -147,7 +147,7 @@
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 3,
@@ -156,7 +156,7 @@
         "category": "棋牌游戏",
         "subCategory": "纸牌",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 4,
@@ -165,7 +165,7 @@
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 5,
@@ -174,7 +174,7 @@
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 6,
@@ -183,7 +183,7 @@
         "category": "轻度休闲",
         "subCategory": "创新品类",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 7,
@@ -192,7 +192,7 @@
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 8,
@@ -201,7 +201,7 @@
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "微信游戏 · 小游戏人气榜（截图校验） / 应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 9,
@@ -210,7 +210,7 @@
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 10,
@@ -219,7 +219,7 @@
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       }
     ],
     "grossing": [
@@ -230,7 +230,7 @@
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 2,
@@ -239,16 +239,16 @@
         "category": "轻度休闲",
         "subCategory": "创新品类",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 3,
-        "title": "无尽冬日",
+        "title": "我要去修行",
         "developer": "开发者信息待来源补充",
-        "category": "动作冒险",
-        "subCategory": "战术竞技",
+        "category": "小游戏",
+        "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 4,
@@ -257,7 +257,7 @@
         "category": "轻度休闲",
         "subCategory": "烧脑",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 5,
@@ -266,25 +266,25 @@
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 6,
-        "title": "我要去修行",
+        "title": "无尽冬日",
         "developer": "开发者信息待来源补充",
-        "category": "小游戏",
-        "subCategory": "玩法待补充",
+        "category": "动作冒险",
+        "subCategory": "战术竞技",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 7,
-        "title": "我的花园世界",
+        "title": "向往的生活",
         "developer": "开发者信息待来源补充",
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 8,
@@ -293,25 +293,25 @@
         "category": "小游戏",
         "subCategory": "玩法待补充",
         "sourceLabel": "应用宝 · 热门榜 / 应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       },
       {
         "rank": 9,
-        "title": "道友来挖宝",
-        "developer": "开发者信息待来源补充",
-        "category": "角色扮演",
-        "subCategory": "回合制",
-        "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
-      },
-      {
-        "rank": 10,
-        "title": "向往的生活",
+        "title": "我的花园世界",
         "developer": "开发者信息待来源补充",
         "category": "轻度休闲",
         "subCategory": "经营",
         "sourceLabel": "应用宝 · 畅销榜",
-        "verifiedAt": "2026-12-15T16:52:16.417Z"
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
+      },
+      {
+        "rank": 10,
+        "title": "青云诀之伏魔",
+        "developer": "开发者信息待来源补充",
+        "category": "角色扮演",
+        "subCategory": "MMORPG",
+        "sourceLabel": "应用宝 · 畅销榜",
+        "verifiedAt": "2026-12-16T10:13:35.437Z"
       }
     ],
     "overseas": [
